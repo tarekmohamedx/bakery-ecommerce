@@ -210,7 +210,7 @@ export class CartComponent implements OnInit{
       text: "Please sign up and log in to continue.",
     }).then(()=>{
       setTimeout(()=>{
-        this.router.navigateByUrl('/register');
+        this.router.navigateByUrl('/login');
           }, 2000)
     })
   }
