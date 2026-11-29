@@ -4,13 +4,13 @@ const sendMail = async(reciverEmail, subject, message)=>{
         const transporter = nodemailer.createTransport({
             service: "gmail",
             auth: {
-                user: "tm6229129@gmail.com",
-                pass: "REDACTED"
+                user: process.env.EMAIL_USER,
+                pass: process.env.EMAIL_PASS
             }
         })
 
     const mailOptions = {
-        from: "tm6229129@gmail.com",
+        from: process.env.EMAIL_USER,
         to: reciverEmail,
         subject: subject,
          html: message

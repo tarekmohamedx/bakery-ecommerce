@@ -46,7 +46,7 @@ app.use(
 
 // ✅ Configure session middleware
 app.use(session({
-  secret: process.env.SESSION_SECRET || 'REDACTED', // Change this to a secure secret
+  secret: process.env.SESSION_SECRET || 'dev-only-change-me', // Change this to a secure secret
   resave: false,
   saveUninitialized: true,
   cookie: { secure: false, httpOnly: true, maxAge: 24 * 60 * 60 * 1000 } // 1 day
