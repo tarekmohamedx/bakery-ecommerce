@@ -1,0 +1,208 @@
+.get-in-touch {
+  max-width: 800px;
+  margin: 50px auto;
+  position: relative;
+  background: linear-gradient(to left ,rgba(240, 222, 119, 0.89),rgb(239, 186, 111));
+color: white ;
+}
+.label{
+ margin-bottom: 30px;
+color: white;
+}
+input{
+  margin-top: 15px;
+}
+
+.get-in-touch .title {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 3.2em;
+  line-height: 48px;
+  padding-bottom: 48px;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.contact-form .form-field {
+  position: relative;
+  margin: 32px 0;
+}
+.contact-form .input-text {
+  display: block;
+  width: 75%;
+  height: 36px;
+  border-width: 0 0 2px 0;
+  border-color: #eeb928;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 400;
+}
+.contact-form .input-text:focus {
+  outline: none;
+}
+
+.contact-form .label {
+  position: absolute;
+  left: 20px;
+  bottom: 30px;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 400;
+  color: #f0a04b;
+  cursor: text;
+  font-weight: bold;
+  transition: -webkit-transform 0.2s ease-in-out;
+  transition: transform 0.2s ease-in-out;
+  transition: transform 0.2s ease-in-out, -webkit-transform 0.2s ease-in-out;
+}
+.contact-form .submit-btn {
+  display: inline-block;
+  background-color: #000;
+  background-image: linear-gradient(125deg, #e3e016, #ccb609);
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 16px;
+  padding: 8px 16px;
+  border: none;
+  width: 100px;
+  cursor: pointer;
+}
+.contact-form .submit-btn:hover {
+  background-color: rgba(165, 42, 42, 0.466);
+}
+
+/* Branch & Quantity Container */
+.branch-container {
+  display: flex;
+  gap: 15px; 
+  align-items: center;
+  width: 100%;
+}
+
+/* Half-width fields for branch and quantity */
+.branch-container .form-field {
+  flex: 1; /* Both take equal space */
+}
+
+/* Label Styling */
+.contact-form .label {
+  position: absolute;
+  top: -30px;
+  left: 5px;
+  font-size: 17px;
+  font-weight: bold;
+  color: white;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Remove Button */
+.remove-btn {
+  background: #d32f2f;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.remove-btn:hover {
+  background: #b71c1c;
+}
+
+
+
+/* Add Button */
+.add-btn {
+  width: 70%;
+  background-color: #e4c195;
+  border: 2px solid #f0a04b;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #d69b6b;
+}
+
+
+.get-in-touch {
+  max-width: 700px;
+  margin: 10 auto;
+  padding: 20px;
+}
+
+.contact-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.form-field {
+  flex: 1 1 calc(50% - 15px);
+  position: relative;
+}
+
+.form-field input,
+.form-field select {
+  width: 50%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-field {
+    flex: 1 1 100%; /* Full Width on Small Screens */
+  }
+
+  .col-lg-6 {
+    flex: 1 1 100%;
+  }
+}
+
+/* Buttons */
+.add-btn,
+.remove-btn {
+
+  color: white;
+  border: none;
+  padding: 3px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 1s;
+}
+
+.add-btn:hover,
+.remove-btn:hover {
+  background: #f2c753;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #5543ca;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.submit-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* Image Upload */
+.mt-2 img {
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
